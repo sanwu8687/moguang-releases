@@ -1,8 +1,29 @@
 {
   "schema_version": 1,
-  "revision": 1,
-  "updated_at": "2026-12-11T14:17:39Z",
-  "announcements": [],
+  "revision": 2,
+  "updated_at": "2026-12-11T15:13:35Z",
+  "announcements": [
+    {
+      "id": "notice-20261211-ze9e",
+      "title": "系统通知",
+      "content": "测试公告功能",
+      "level": "info",
+      "display": [
+        "banner",
+        "center"
+      ],
+      "pinned": false,
+      "closable": true,
+      "min_version": "",
+      "max_version": "",
+      "starts_at": "",
+      "expires_at": "",
+      "action_label": "",
+      "action_url": "",
+      "published_at": "2026-12-11T15:13:02Z",
+      "enabled": true
+    }
+  ],
   "changelog": [
     {
       "version": "0.1.16",
