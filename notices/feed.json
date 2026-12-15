@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "revision": 3,
-  "updated_at": "2026-12-11T15:33:04Z",
+  "revision": 4,
+  "updated_at": "2026-12-15T04:59:09Z",
   "announcements": [
     {
       "id": "notice-20261211-ze9e",
@@ -25,6 +25,13 @@
     }
   ],
   "changelog": [
+    {
+      "version": "0.1.18",
+      "published_at": "2026-12-15T04:59:09Z",
+      "title": "魔光快创 v0.1.18",
+      "notes": "1. 修复新建或切换短剧项目进入「剧集与检索」页时，偶尔误报「Episode not found in project」提示的问题；\n2. 优化多项目切换时的页面状态隔离与并发请求保护，避免快速切换项目导致旧项目剧集数据或导入目录残留。",
+      "highlight": true
+    },
     {
       "version": "0.1.17",
       "published_at": "2026-12-11T15:33:04Z",
