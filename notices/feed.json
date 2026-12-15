@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "revision": 4,
-  "updated_at": "2026-12-15T04:59:09Z",
+  "revision": 5,
+  "updated_at": "2026-12-15T05:18:22Z",
   "announcements": [
     {
       "id": "notice-20261211-ze9e",
@@ -25,6 +25,13 @@
     }
   ],
   "changelog": [
+    {
+      "version": "0.1.19",
+      "published_at": "2026-12-15T05:18:22Z",
+      "title": "魔光快创 v0.1.19",
+      "notes": "1. 修复开启系统代理时本地 Ollama 模型连接失败（All connection attempts failed）的问题，并在本机已安装 Ollama 时支持自动拉起服务与模型别名自愈；\n2. 本地模型不可用时自动回退至已配置 API Key 的云端大模型；若无可用 LLM，剧情理解与高光爆点挖掘自动启用离线规则兜底，不再频繁失败；\n3. 优化「剧情与爆点」页面本地模型就绪检测与引导，新增「极速离线挖爆点」和「跳过直接去顺剪」快捷入口。",
+      "highlight": true
+    },
     {
       "version": "0.1.18",
       "published_at": "2026-12-15T04:59:09Z",
