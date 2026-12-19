@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "revision": 5,
-  "updated_at": "2026-12-15T05:18:22Z",
+  "revision": 6,
+  "updated_at": "2026-12-19T15:45:18Z",
   "announcements": [
     {
       "id": "notice-20261211-ze9e",
@@ -25,6 +25,13 @@
     }
   ],
   "changelog": [
+    {
+      "version": "0.1.20",
+      "published_at": "2026-12-19T15:45:18Z",
+      "title": "魔光快创 v0.1.20",
+      "notes": "新增14语种海外短剧全链路支持（繁体中文、韩语、西班牙语、葡萄牙语、印尼语、泰语、越南语、马来语、菲律宾语、法语、德语及原有中英日）；扩充各语种Edge TTS推荐男女音色及西语/印尼语一键出海配方；优化西语/越语重音断行、泰语花字截断与多语种字幕自动字体适配。",
+      "highlight": true
+    },
     {
       "version": "0.1.19",
       "published_at": "2026-12-15T05:18:22Z",
