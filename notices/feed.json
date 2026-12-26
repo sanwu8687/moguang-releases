@@ -1,8 +1,28 @@
 {
   "schema_version": 1,
-  "revision": 7,
-  "updated_at": "2026-12-26T06:09:10Z",
+  "revision": 8,
+  "updated_at": "2026-12-26T06:11:08Z",
   "announcements": [
+    {
+      "id": "ai-mcp-beta-v0.1.21",
+      "title": "v0.1.21 已发布 · 强烈推荐实测「AI 接入（MCP）」协同创作",
+      "content": "【本次重点升级】\n1. 剧情解说工厂全链路增强：新增 5 套解说风格引导、故事圣经人物注入、1+9 防剧透、强制 Critic-Rewrite 精修及 Watch-and-Write 看片直写；\n2. 配音与混音升级：新增 6 个云端/本地高表现力 TTS 预设、专有名词纠音词典、静音裁剪、词级字幕对齐及解说下拟音底轨控制；\n3. 画音质检与 MCP 同步增强：修复口型防撞与补切，接入多镜头拼图 VLM 批量打标。\n\n【推荐体验「AI 接入（MCP 服务）」完成日常工作】\n软件已内置 77 个标准化 MCP 工具与 moguang-producer 导演工作流 Skill，可直接让你的 AI 助手（Antigravity / Cursor / Claude Code / Codex）协助完成分析、爆点挖掘、1+9 解说规划、Batch 渲染与审片修剪：\n• 3 步接入：打开左侧「MCP 服务」→ 确认服务开启并点击对应客户端「一键写入配置」+「安装全局创作 Skill」→ 重启/刷新 AI 助手即可用自然语言直接下发创作任务；\n• 测试建议：首次体验推荐将权限档位设为「协作」或「自主执行」（暂不开启含删除操作的「管理员」档），欢迎大家体验后反馈高频痛点。",
+      "level": "success",
+      "display": [
+        "banner",
+        "center"
+      ],
+      "pinned": true,
+      "closable": true,
+      "min_version": "",
+      "max_version": "",
+      "starts_at": "",
+      "expires_at": "",
+      "action_label": "",
+      "action_url": "",
+      "published_at": "2026-12-26T06:11:08Z",
+      "enabled": true
+    },
     {
       "id": "notice-20261211-ze9e",
       "title": "系统通知",
