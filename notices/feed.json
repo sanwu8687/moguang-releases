@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "revision": 6,
-  "updated_at": "2026-12-19T15:45:18Z",
+  "revision": 7,
+  "updated_at": "2026-12-26T06:09:10Z",
   "announcements": [
     {
       "id": "notice-20261211-ze9e",
@@ -25,6 +25,13 @@
     }
   ],
   "changelog": [
+    {
+      "version": "0.1.21",
+      "published_at": "2026-12-26T06:09:10Z",
+      "title": "魔光快创 v0.1.21",
+      "notes": "1. 剧情解说工厂全链路升级：新增5套解说风格、故事圣经人物注入、1+9防剧透与强制Critic精修，支持Watch-and-Write看片直写与强制重生成文案；2. 语音与混音升级：新增6个云端/本地高表现力TTS预设（Volcengine v2/MiniMax 2.5/IndexTTS-2/Qwen3-TTS/CosyVoice3/Fish-Audio S1-Mini）、专有名词纠音词典、静音裁剪与词级字幕对齐，以及解说下原片拟音底轨保留控制；3. 画面质检与AI接入增强：修复口型防撞与哑巴补切、1+9锚点稳定与多镜头VLM拼图打标，MCP服务同步支持新解说参数。",
+      "highlight": true
+    },
     {
       "version": "0.1.20",
       "published_at": "2026-12-19T15:45:18Z",
